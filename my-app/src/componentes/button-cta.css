@@ -1,0 +1,17 @@
+
+.cta-button {
+    margin-top: 30px;
+    padding: 15px 40px;
+    font-family: 'Orbitron', sans-serif;
+    background: #6d28d9;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: box-shadow 0.3s ease;
+}
+.cta-button:hover {
+    box-shadow: 0 0 20px #6d28d9;
+}
